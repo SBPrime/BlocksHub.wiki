@@ -1,1 +1,55 @@
-Welcome to the BlocksHub wiki!
+# Description
+
+BlocksHub is a Logger & Block access API for world editing plugins. It provides a uniform way to access many block logger plugins and a simple way to check permissions to place a block.
+Installation
+
+To install the plugin simply follow those steps:
+
+1. Download the plugin
+1. Copy the jar file into the plugins folder
+1. Restart the server 
+
+# Download
+
+Check [releases](https://github.com/SBPrime/BlocksHub/releases)
+
+# Features:
+
+* Provide uniform access to Block placing access plugins
+* Provide uniform access to send blocks into Block logger plugins
+* Provide uniform access to restore blocks using Block logger plugins 
+
+## Supported block loggers:
+* CoreProtect
+* LogBlock
+* Prism
+* HawkEye
+* LibelulaLogger (planed) 
+
+## Supported block access plugins:
+* WorldGuard
+* Regios (planed)
+* WatchBlock (planed) 
+
+# Commands
+
+All commands should by in this format: _/BlocksHub \<command\>_ or _/BH \<command\>_.
+
+## Status
+
+Display the plugin status
+
+Permissions: BlocksHub.admin.state
+
+## Reload
+
+Reload blocks hub config
+
+**Permissions:** BlocksHub.admin.reload
+# MCStats
+
+This plugin uses MCStats to gather statistics. It gathers only the standard stats gathered for most of MCStat's enabled plugins (for example: OS, Java version, CPU, country, plugin and server version). For details what exactly is gathered click on the graph below. To disable the stats you need to disable stats gathering for MCStats (set opt-out to true in plugins/PluginMetrics/config.yml). This disables all the stats gathering for all plugins that use the default MCStats.
+
+Thank you for using this plugin.
+
+[![Thank you](http://api.mcstats.org/plugin-preview/BlocksHub.png)](http://mcstats.org/plugin/BlocksHub)
