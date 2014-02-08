@@ -53,3 +53,10 @@ This plugin uses MCStats to gather statistics. It gathers only the standard stat
 Thank you for using this plugin.
 
 [![Thank you](http://api.mcstats.org/plugin-preview/BlocksHub.png)](http://mcstats.org/plugin/BlocksHub)
+
+#Donate
+**Programmer:** "an organism that turns caffeine and pizza into software". 
+
+If you like you can buy me a pizza ;)
+
+[![Donate](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?business=SB_Prime%40poczta.onet.pl&cmd=_donations&lc=US&item_name=BlocksHub&bn=PP-DonationsBF%3Abtn_donateCC_LG.gif%3ANonHosted&rm=1&no_shipping=1&currency_code=USD)
