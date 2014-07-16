@@ -28,6 +28,7 @@ Check [releases](https://github.com/SBPrime/BlocksHub/releases)
 
 ## Supported block access plugins:
 * WorldGuard
+* Residence
 * Regios (planed)
 * WatchBlock (planed) 
 
