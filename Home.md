@@ -48,6 +48,28 @@ Permissions: BlocksHub.admin.state
 Reload blocks hub config
 
 **Permissions:** BlocksHub.admin.reload
+
+# Configuration
+
+## **version** 
+
+The configuration format version (do not change)
+
+
+## **worlds** 
+
+List of worlds that blocks hub works on (logging and access control). If you do not add your world here logging and access control will be disabled for it. Each entry is case insensitive. In each row you need to enter the full name of the world or use a regexp to define multiple worlds.
+
+## Sample
+
+    BlocksHub:
+      version: 2
+      worlds:
+        - world
+        - world_nether
+        - world_the_end
+        - world.*
+
 # MCStats
 
 This plugin uses MCStats to gather statistics. It gathers only the standard stats gathered for most of MCStat's enabled plugins (for example: OS, Java version, CPU, country, plugin and server version). For details what exactly is gathered click on the graph below. To disable the stats you need to disable stats gathering for MCStats (set opt-out to true in plugins/PluginMetrics/config.yml). This disables all the stats gathering for all plugins that use the default MCStats.
